@@ -1,0 +1,5 @@
+[
+    {"codigo": "REC01", "tema": "T01", "nombre": "Video: Ecuaciones paso a paso", "tipo": "video"},
+    {"codigo": "REC02", "tema": "T02", "nombre": "Lectura: Teoremas básicos", "tipo": "lectura"},
+    {"codigo": "REC03", "tema": "T03", "nombre": "Práctica: Ejercicios de bucles", "tipo": "practica"}
+]

@@ -1,0 +1,5 @@
+[
+    {"codigo": "E001", "nombre": "Ana Torres", "trabaja": true, "beca": true, "estilo": "visual"},
+    {"codigo": "E002", "nombre": "Luis Gómez", "trabaja": false, "beca": false, "estilo": "auditivo"},
+    {"codigo": "E003", "nombre": "María Paz", "trabaja": true, "beca": false, "estilo": "kinestesico"}
+]

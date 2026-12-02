@@ -1,0 +1,5 @@
+[
+    {"codigo": "T01", "nombre": "Álgebra y Ecuaciones", "umbral": 70.0},
+    {"codigo": "T02", "nombre": "Geometría", "umbral": 70.0},
+    {"codigo": "T03", "nombre": "Estructuras de Control", "umbral": 75.0}
+]

@@ -1,0 +1,4 @@
+[
+    {"codigo": "MAT101", "nombre": "Matemática Básica", "creditos": 4, "prerrequisitos": [], "temas": ["T01", "T02"]},
+    {"codigo": "PRG101", "nombre": "Programación I", "creditos": 4, "prerrequisitos": ["MAT101"], "temas": ["T03"]}
+]

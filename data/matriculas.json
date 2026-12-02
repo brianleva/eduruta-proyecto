@@ -1,0 +1,5 @@
+[
+    {"estudiante": "E001", "curso": "MAT101", "nota": 8.5, "asistencia": 60.0, "horas_estudio": 3.0, "dominio": {"T01": 40.0, "T02": 50.0}},
+    {"estudiante": "E002", "curso": "MAT101", "nota": 15.0, "asistencia": 90.0, "horas_estudio": 10.0, "dominio": {"T01": 80.0, "T02": 75.0}},
+    {"estudiante": "E003", "curso": "PRG101", "nota": 11.0, "asistencia": 80.0, "horas_estudio": 6.0, "dominio": {"T03": 60.0}}
+]
